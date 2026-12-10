@@ -1,0 +1,6 @@
+requests>=2.31.0
+Pillow>=10.0.0
+opencv-python-headless>=4.10.0
+numpy>=1.26.0
+# GitHub 专业 AI 去水印库（LaMa 深度学习修复模型，与 Sanster/IOPaint 同源）：
+# simple-lama-inpainting>=0.1.2
